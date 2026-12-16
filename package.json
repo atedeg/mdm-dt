@@ -6,6 +6,6 @@
     "conventional-changelog-conventionalcommits": "10.4.1"
   },
   "engines": {
-    "node": "18.20"
+    "node": "20.20"
   }
 }
