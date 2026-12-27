@@ -73,7 +73,7 @@ val commonSettings = Seq(
     "com.softwaremill.sttp.tapir" %% "tapir-http4s-client" % "1.0.6",
     "org.typelevel" %% "log4cats-core" % "2.5.0",
     "org.typelevel" %% "log4cats-slf4j" % "2.5.0",
-    "org.slf4j" % "slf4j-api" % "2.0.3",
+    "org.slf4j" % "slf4j-api" % "2.0.20",
     "org.slf4j" % "slf4j-simple" % "2.0.20",
   ),
 )
