@@ -6,6 +6,6 @@
     "conventional-changelog-conventionalcommits": "10.4.3"
   },
   "engines": {
-    "node": "22.24"
+    "node": "24.24"
   }
 }
