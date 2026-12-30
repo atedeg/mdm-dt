@@ -64,7 +64,7 @@ val commonSettings = Seq(
     "org.http4s" %% "http4s-dsl" % "0.23.16",
     "org.http4s" %% "http4s-blaze-client" % "0.23.12",
     "io.circe" %% "circe-generic" % "0.14.3",
-    "io.circe" %% "circe-core" % "0.14.3",
+    "io.circe" %% "circe-core" % "0.14.17",
     "io.circe" %% "circe-generic" % "0.14.3",
     "io.circe" %% "circe-parser" % "0.14.3",
     "com.softwaremill.sttp.tapir" %% "tapir-json-circe" % "1.0.6",
