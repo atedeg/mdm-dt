@@ -10,7 +10,7 @@ jobs:
   deploy:
     runs-on: ubuntu-20.04
     steps:
-      - uses: actions/checkout@v5.1.0
+      - uses: actions/checkout@v6.1.0
         with:
           submodules: true
 
